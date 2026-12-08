@@ -1,0 +1,14 @@
+{
+  "run_id": "RUN_04",
+  "model_version": "Gemini 4 Neon (XHigh)",
+  "conversation_id": "0c8fe056-4e9c-4099-9b46-f5c6b4855593",
+  "turn1_user_created_at": "2026-12-08T21:20:06Z",
+  "turn1_model_created_at": "2026-12-08T21:20:07Z",
+  "turn2_user_created_at": "2026-12-08T21:23:44Z",
+  "wall_clock_upper_bound_seconds": 217,
+  "turn1_tool_calls_count": 0,
+  "input_tokens": 17547,
+  "cache_read_tokens": 0,
+  "output_tokens": 26849,
+  "think_seconds_note": "Exact UI Think seconds and Turn 1 completion timestamp are not recorded in the local session transcript logs (only step created_at timestamps are logged). wall_clock_upper_bound_seconds (217) is computed as turn2_user_created_at minus turn1_model_created_at (218 seconds from turn1_user_created_at) and includes user reading/typing time before Turn 2."
+}
