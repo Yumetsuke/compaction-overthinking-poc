@@ -101,8 +101,9 @@ Our sole narrow contribution in this note is documenting the **compaction-induce
 ```text
 .
 ├── README.md
-├── LICENSE                         # CC BY 4.0 (no patent license granted)
-├── SHA256SUMS.txt                  # Root checksum manifest (README, LICENSE, screenshots)
+├── CITATION.cff                  # Machine-readable citation metadata (Zenodo / GitHub)
+├── LICENSE                       # CC BY-NC-SA 4.0 (from v0.1.1; no patent license granted)
+├── SHA256SUMS.txt                # Root checksum manifest (README, LICENSE, CITATION, screenshots)
 ├── Thought for Xs  RUN_01.png      # UI proof: 74s
 ├── Thought for Xs  RUN_02.png      # UI proof: 29s
 ├── Thought for Xs  RUN_03.png      # UI proof: 35s
