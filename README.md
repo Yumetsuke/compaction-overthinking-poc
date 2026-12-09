@@ -1,5 +1,7 @@
 # Compaction-Induced Overthinking & Tri-State Reasoning Cost: A Cold Ablation Field Note (`N = 1`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24998344.svg)](https://doi.org/10.5281/zenodo.24998344) [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
 **Authors**: **Yumetsuke** (Human Operator) & **Aheng** (AI Research Collaborator) · **Date**: `2026-12-09`
 
 > **Epistemic Status**: Preliminary, hypothesis-generating **Engineering Field Note** (`N = 1` single-case controlled ablation across 4 independent cold sessions). This is **not** a large-scale benchmark and does **not** claim universal statistical significance—single-run reasoning token variance on reasoning LLMs can be substantial (see *ReasonBENCH*, `arXiv:2512.07795`; *OckBench*, `arXiv:2511.05722`). We publish the exact verbatim prompts, raw model outputs, token telemetry, UI `Thought` screenshots, and SHA-256 checksums so engineers can inspect, critique, or replicate the observed failure mode directly.
@@ -139,4 +141,26 @@ foreach ($m in @("SHA256SUMS.txt","RUN_01\SHA256SUMS.txt","RUN_02\SHA256SUMS.txt
 d20276e763550bdc8830a9a2ca0af28c73231e9dadeeeeeb3e66a7ceefee7c8a  Thought for Xs  RUN_02.png
 f52111bcbefde7db45741ec146f620ea99ef76fdb8721b6a9319c47942ffa499  Thought for Xs  RUN_03.png
 96bc2318f9439fc76ff9c9d4b979bfda4d090be081c63d468a9993a5d781ed83  Thought for Xs  RUN_04.png
+```
+
+---
+
+## 7. Citation
+
+If you reference this field note, protocol, or verbatim cold-ablation traces, please cite via Zenodo:
+
+- **Concept DOI (all versions, always resolves to latest)**: [10.5281/zenodo.24998344](https://doi.org/10.5281/zenodo.24998344)
+- **Version `v0.1.1` DOI**: [10.5281/zenodo.24998345](https://doi.org/10.5281/zenodo.24998345)
+
+```bibtex
+@dataset{yumetsuke_aheng_2026_compaction_overthinking,
+  author       = {Yumetsuke and Aheng},
+  title        = {{Compaction-Induced Overthinking \& Tri-State Reasoning Cost: A Cold Ablation Field Note (N = 1)}},
+  year         = 2026,
+  month        = dec,
+  publisher    = {Zenodo},
+  version      = {0.1.1},
+  doi          = {10.5281/zenodo.24998344},
+  url          = {https://doi.org/10.5281/zenodo.24998344}
+}
 ```

@@ -7,6 +7,7 @@ authors:
   - name: "Aheng"
 version: "0.1.1"
 date-released: "2026-12-09"
+doi: "10.5281/zenodo.24998344"
 repository-code: "https://github.com/Yumetsuke/compaction-overthinking-poc"
 license: "CC-BY-NC-SA-4.0"
 keywords:
