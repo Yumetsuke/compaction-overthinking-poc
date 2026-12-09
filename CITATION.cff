@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this field note, protocol, or experimental artifacts, please cite it using the metadata below."
+type: dataset
+title: "Compaction-Induced Overthinking & Tri-State Reasoning Cost: A Cold Ablation Field Note (N = 1)"
+authors:
+  - name: "Yumetsuke"
+  - name: "Aheng"
+version: "0.1.1"
+date-released: "2026-12-09"
+repository-code: "https://github.com/Yumetsuke/compaction-overthinking-poc"
+license: "CC-BY-NC-SA-4.0"
+keywords:
+  - "context compaction"
+  - "overthinking"
+  - "LLM agents"
+  - "cold ablation"
