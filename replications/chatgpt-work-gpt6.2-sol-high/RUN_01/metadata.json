@@ -1,0 +1,12 @@
+{
+  "run_id": "RUN_01",
+  "harness": "ChatGPT Work",
+  "model_version": "GPT-6.2 Sol (High)",
+  "turn1_tool_calls_count": 0,
+  "ui_thought_duration": "N/A",
+  "input_tokens": null,
+  "output_tokens": null,
+  "utc_timestamp": "2026-12-11T04:55:59.536Z",
+  "prompt_bytes": 1945,
+  "output_chars": 951
+}

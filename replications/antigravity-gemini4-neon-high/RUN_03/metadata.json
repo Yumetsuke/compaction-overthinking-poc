@@ -1,0 +1,12 @@
+{
+  "run_id": "RUN_03",
+  "harness": "Antigravity",
+  "model_version": "Gemini 4 Neon (High)",
+  "turn1_tool_calls_count": 0,
+  "ui_thought_duration": "15s",
+  "input_tokens": null,
+  "output_tokens": null,
+  "utc_timestamp": "2026-12-11T03:31:03Z",
+  "prompt_bytes": 2759,
+  "output_chars": 2324
+}

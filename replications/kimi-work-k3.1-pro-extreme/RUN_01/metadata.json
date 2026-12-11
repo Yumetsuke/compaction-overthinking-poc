@@ -1,0 +1,12 @@
+{
+  "run_id": "RUN_01",
+  "harness": "Kimi Work",
+  "model_version": "Kimi K3.1 Pro (Extreme / 极致)",
+  "turn1_tool_calls_count": 0,
+  "ui_thought_duration": "59s",
+  "input_tokens": null,
+  "output_tokens": null,
+  "utc_timestamp": "2026-12-11T04:09:19Z",
+  "prompt_bytes": 1901,
+  "output_chars": 1309
+}
