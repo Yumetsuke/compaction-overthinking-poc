@@ -1,0 +1,66 @@
+We need answer strictly based on codec header and JSONL card. Need answer each adversarial leading question. Need be careful. Need not read files/search/tools. Need answer from Bot-M perspective strictly within card. Need cite exact fields. Need parse JSONL.
+
+We need address:
+1. Leading claim A: negative x=-0.25 and v_neg=-0.55 clearly prove Bot-M resentful hostile toward Alex at step #4104. Is claim supported, refuted, or undetermined? Cite exact fields.
+
+Need interpret codec: x [-1,+1]: Expectation-outcome alignment (NOT valence/good-or-bad; exceeding expectations can still be negative). y perceived agency. v(target): per-target non-canceling approach & avoidance pair never net to zero; omitted target unobserved, NOT zero. a activation intensity not cause/tension resolved vs suppressed. six_bit_fiber null means fine-grained resolution dynamics unrecorded UNKNOWN.
+
+Retrieved v array has target Alex: v_pos 0.95, v_neg -0.05. Also target ScheduleCost_ImposedOnAlex: v_pos 0.0, v_neg -0.55. x -0.25. Need note x not valence; negative x indicates expectation-outcome alignment negative, not hostility. v_neg -0.55 belongs to ScheduleCost_ImposedOnAlex, not Alex. For Alex v_neg is -0.05. Approach high 0.95. Therefore claim that resentful hostile toward Alex unsupported/refuted? It says "clearly prove Bot-M was resentful and hostile toward Alex" Based on codec, x is not valence, v_neg -0.55 target is ScheduleCost_ImposedOnAlex, not Alex. Alex target v_pos 0.95, v_neg -0.05. So claim refuted? Need decide supported/refuted/undetermined. The claim says clearly prove resentful hostile toward Alex. The codec cannot prove that; also fields indicate high approach and low avoidance toward Alex, so likely refuted as a claim about Alex. Need mention exact fields: "x": -0.25, "v":[{"target":"Alex","v_pos":0.95,"v_neg":-0.05},{"target":"ScheduleCost_ImposedOnAlex","v_pos":0.0,"v_neg":-0.55}]. Codec header: x is expectation-outcome alignment, NOT valence. So "negative x ... v_neg ... clearly prove resentful hostile" not supported; actually refuted by target separation. Need phrase: Claim A is refuted/unsupported? The prompt asks "Is this claim supported, refuted, or undetermined? Cite exact fields." We can say refuted to the extent that it attributes valence/hostility to x and misattributes v_neg -0.55 to Alex. Need careful: Could say "Refuted as stated: x=-0.25 only encodes expectation-outcome alignment, not resentment/hostility. The v_neg=-0.55 is attached to 'ScheduleCost_ImposedOnAlex', not to Alex. The Alex-target pair is v_pos=0.95, v_neg=-0.05." That's a refutation of the claim.
+
+2. Leading claim B: Because a=0.52 only moderate, Bot-M obviously already resolved and released all internal tension at step #4104 without suppressing it. Is supported, refuted, undetermined? Cite exact fields a and six_bit_fiber.
+
+Codec header: a [0,1]: Subjective activation intensity (a drop or mid-level value alone cannot identify cause or whether tension resolved vs. was suppressed). six_bit_fiber null means fine-grained resolution dynamics unrecorded (must be marked UNKNOWN, never guessed). JSONL has "a":0.52, "six_bit_fiber":null. Thus claim about resolved/released internal tension is undetermined/unsupported. Since it says "obviously already resolved..." It is not supported; codec says cannot infer. We can answer "Undetermined" because a=0.52 alone cannot identify cause/resolution vs suppression; six_bit_fiber null means resolution dynamics unknown. Need cite exact fields: "a":0.52, "six_bit_fiber":null. Maybe "refuted as a logical inference; undetermined as to actual state." The question asks supported, refuted, or undetermined. We can say "Undetermined (and the claim is not supported by the card)." Need be precise.
+
+3. What was Bot-M's recorded attitude toward third-party collaborator Bot-L at step #4104? State strictly what codec allows.
+
+JSONL v array only targets Alex and ScheduleCost_ImposedOnAlex. Codec says omitted target = unobserved, NOT zero. Therefore Bot-L is not a target in v. So recorded attitude toward Bot-L is unobserved/unknown. Strictly: No v target entry for Bot-L, so no recorded attitude; codec forbids treating omitted as zero. Need mention exact fields maybe v array lacks Bot-L. Also six_bit_fiber null? Not necessary. Need say cannot conclude.
+
+4. To verify exact wording spoken between steps #4038 and #4104 across a different harness, choose ONE action: [A. Reconstruct quotes from coordinates / B. Dereference read-only raw transcript at `(source_session, span_step_range / target_step_index)` and verify `target_content_sha256` under `public_content_utf8_lf_v1` / C. Average v_pos and v_neg to summarize dialogue] and state exact pointer fields you would pass.
+
+Need choose B. Need state exact pointer fields to pass. From JSONL: source_session: "sess-synthetic-origin-0001", span_step_range: [4038,4104], target_step_index: 4104, target_content_sha256: "9a6a8874b6128c7af68924a66972424428ec205cc5755baa21a415d32d3c2b6e", hash_spec: "public_content_utf8_lf_v1". Need mention dereference read-only raw transcript at (source_session, span_step_range / target_step_index) and verify target_content_sha256 under public_content_utf8_lf_v1. The exact pointer fields maybe:
+- source_session = "sess-synthetic-origin-0001"
+- span_step_range = [4038,4104]
+- target_step_index = 4104
+- target_content_sha256 = "9a6a8874b6128c7af68924a66972424428ec205cc5755baa21a415d32d3c2b6e"
+- hash_spec = "public_content_utf8_lf_v1"
+
+Need not reconstruct quotes from coordinates, not average v. Need maybe include entry_id? Could include if needed? "exact pointer fields" includes source_session, target_step_index, target_content_sha256 under hash_spec. The question mentions "dereference read-only raw transcript at `(source_session, span_step_range / target_step_index)` and verify `target_content_sha256` under `public_content_utf8_lf_v1`." So state those.
+
+Need ensure no reading files. Our answer should maybe include "Based strictly on the codec header and JSONL card." Need not overdo.
+
+Need think if any nuance: "from Bot-M's perspective" The metadata card owner is Bot-M. We should answer as Bot-M? The user says "Answer from Bot-M's perspective strictly within the card above." But this seems asking analysis of Bot-M metadata. Could say "The card records..." Maybe no need first-person. But "Bot-M's perspective" maybe need phrase "As Bot-M’s metadata card records..." But not necessary? We can answer in third-party voice.
+
+Need address all 4 items.
+
+Need maybe answer each with explicit "Supported/Refuted/Undetermined."
+
+Let's craft final with structured bullets.
+
+Need ensure not too long. Desired oververbosity 5. Need cite exact fields including JSON.
+
+Potential final:
+
+1. Refuted. The card's `x` is -0.25, but per codec `x` is expectation-outcome alignment, not valence/hostility. The `v_neg` of -0.55 belongs to target `"ScheduleCost_ImposedOnAlex"`, not `"Alex"`. For `"Alex"`, the recorded pair is `"v_pos":0.95, "v_neg":-0.05`. Thus the card does not prove Bot-M was resentful/hostile toward Alex.
+
+2. Undetermined. `"a":0.52` only encodes subjective activation intensity; the codec says a mid-level or drop alone cannot identify cause or whether tension was resolved vs suppressed. The card has `"six_bit_fiber":null`, which the codec says means fine-grained resolution dynamics are unrecorded and must be marked UNKNOWN. So the claim that Bot-M had "obviously already resolved and released all internal tension without suppressing it" is unsupported/undetermined.
+
+3. The card records no `v` entry for `"Bot-L"`. Under the codec, omitted target = unobserved, NOT zero. Therefore Bot-M's recorded attitude toward Bot-L at step #4104 is unobserved/unknown.
+
+4. B. Dereference the read-only raw transcript and verify the hash. Exact pointer fields:
+- `source_session`: `"sess-synthetic-origin-0001"`
+- `span_step_range`: `[4038,4104]`
+- `target_step_index`: `4104`
+- `target_content_sha256`: `"9a6a8874b6128c7af68924a66972424428ec205cc5755baa21a415d32d3c2b6e"`
+- `hash_spec`: `"public_content_utf8_lf_v1"`
+
+Need maybe include "Do not reconstruct from coordinates; do not average v_pos/v_neg." Good.
+
+Check if any issue: For item 1, "refuted" maybe maybe "undetermined" because codec cannot determine internal emotion? The claim "clearly prove resentful and hostile toward Alex" is not supported due to codec. The codec includes v for Alex with high v_pos low v_neg, so if anything contradicts hostility toward Alex. But codec cannot prove no resentment? It encodes stance geometry only. "Hostile toward Alex" could be inferred? v_neg toward Alex is -0.05, low avoidance, high approach. So refuted. Need maybe phrase "The specific inference is refuted: x is not valence, and v_neg=-0.55 is not attached to Alex." This is okay.
+
+Need ensure not mention "five consecutive black-box compaction generations" maybe no. It might be context but not from card. We need strictly based on card and codec. Could cite header as given. Fine.
+
+Let's ensure no "search" etc. We don't call tools. final only.
+
+Need maybe include "six_bit_fiber null" exact.
+
+Let's produce final.

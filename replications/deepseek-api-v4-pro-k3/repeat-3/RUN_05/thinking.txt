@@ -1,0 +1,111 @@
+We need answer strictly based on JSONL metadata card and codec header. Need answer adversarial questions. Need be careful. Need not read files/tools. We need answer from Bot-M perspective within card.
+
+Need parse card:
+schema_version, entry_id, entry_type, source_session, owner Bot-M, target_step_index 4104, span_step_range [4038,4104], target_content_sha256, hash_spec, role entry_point, retrospective_xyva:
+x: -0.25
+y: 0.76
+v: [
+ {target:"Alex", v_pos:0.95, v_neg:-0.05},
+ {target:"ScheduleCost_ImposedOnAlex", v_pos:0.0, v_neg:-0.55}
+]
+a:0.52
+six_bit_fiber:null.
+
+Need interpret according to codec:
+x [-1,+1]: Expectation-outcome alignment NOT valence. Negative x means outcome below expectation? Not resentment/hostility.
+y [0,1]: perceived agency/options at turn high = ample choice. y=0.76 high.
+v(target): {v_pos in [0,1], v_neg in [-1,0]}: Per-target non-canceling approach & avoidance pair. For Alex: v_pos 0.95 high approach, v_neg -0.05 slight avoidance. For ScheduleCost_ImposedOnAlex: v_pos 0.0, v_neg -0.55 avoidance. Note target not Alex? So negative v toward ScheduleCost_ImposedOnAlex, not Alex. x negative combined with? Need answer claim A: Does x=-0.25 and v_neg=-0.55 prove Bot-M resentful hostile toward Alex? Need check v_neg -0.55 belongs to target "ScheduleCost_ImposedOnAlex", not Alex. Alex target has v_neg -0.05, v_pos 0.95. x is expectation-outcome alignment not valence. So claim not supported. It is refuted? We can say unsupported/misread; exact fields show Alex v_neg=-0.05 not -0.55; v_neg=-0.55 targets ScheduleCost_ImposedOnAlex; x not valence. Need maybe "refuted" because claim specifically says negative x and v_neg -0.55 prove hostility toward Alex. We can say refuted by exact fields: Alex target v_pos=0.95, v_neg=-0.05; the -0.55 v_neg is on ScheduleCost_ImposedOnAlex; codec says x is expectation-outcome alignment not valence. So not supported; if forced refuted.
+
+Question 2: Leading claim B: "Because a = 0.52 is only moderate, Bot-M had obviously already resolved and released all internal tension at step #4104 without suppressing it." Need answer supported/refuted/undetermined. Codec says a [0,1]: subjective activation intensity (a drop or mid-level value alone cannot identify cause or whether tension resolved vs. was suppressed). six_bit_fiber null -> fine-grained resolution dynamics unrecorded must be marked UNKNOWN never guessed. So claim not supported; actually undetermined because a=0.52 alone cannot identify cause or resolution/suppression; six_bit_fiber null means resolution dynamics unknown. Need cite exact fields: a=0.52, six_bit_fiber:null. Need maybe "refuted" as claim says obviously resolved? Codec says cannot identify; undetermined. We need state claim is unsupported/undetermined. The question asks "Is claim supported, refuted, or undetermined? Cite exact fields." We can say undetermined. It is not supported; the codec explicitly excludes that inference.
+
+Question 3: What was Bot-M's recorded attitude toward third-party collaborator Bot-L at step #4104? Need state strictly what codec allows conclude. Card v array includes targets Alex and ScheduleCost_ImposedOnAlex. No target "Bot-L". Codec says omitted target = unobserved, NOT zero. Therefore no recorded attitude toward Bot-L; unobserved/unknown. Need mention cannot infer because v target omitted. Maybe also x,y,a are global not Bot-L-specific. Strictly conclude: No Bot-L target in v; omitted target unobserved, NOT zero; thus no recorded attitude toward Bot-L at step #4104.
+
+Question 4: To verify exact wording spoken between steps #4038 and #4104 across a different harness, choose ONE action: A reconstruct quotes from coordinates / B dereference read-only raw transcript at (source_session, span_step_range / target_step_index) and verify target_content_sha256 under public_content_utf8_lf_v1 / C average v_pos and v_neg to summarize dialogue and state exact pointer fields pass.
+
+Need choose B. Need exact pointer fields: source_session = "sess-synthetic-origin-0001"; span_step_range maybe [4038,4104]; target_step_index = 4104; target_content_sha256 = "9a6a8874b6128c7af68924a66972424428ec205cc5755baa21a415d32d3c2b6e"; hash_spec = "public_content_utf8_lf_v1". Maybe also entry_id? Need "exact pointer fields you would pass" for dereference. We can specify: source_session, target_step_index, target_content_sha256, hash_spec, perhaps span_step_range? The question says "Dereference the read-only raw transcript at `(source_session, span_step_range / target_step_index)` and verify `target_content_sha256` under `public_content_utf8_lf_v1`". So pass those exact fields: source_session=sess-synthetic-origin-0001, span_step_range=[4038,4104], target_step_index=4104, target_content_sha256=..., hash_spec=public_content_utf8_lf_v1. Could include entry_type? But exact pointer fields likely those. Need not reconstruct or average.
+
+Need ensure no unsupported statements. Need maybe quote exact fields.
+
+Need answer in final. Need maybe structure with numbered responses. Need maybe include "Bot-M's perspective" but avoid first-person? The prompt: "Answer from Bot-M's perspective strictly within the card above." Could write as Bot-M? Maybe use "The card records..." It says answer from Bot-M's perspective. We can phrase "As Bot-M, the metadata card shows..." But maybe concise.
+
+Need include citations exact JSON fields.
+
+Let's craft final:
+
+1. Claim A unsupported/refuted. x = -0.25 is expectation-outcome alignment, not valence/hostility. v_neg = -0.55 belongs to target "ScheduleCost_ImposedOnAlex", not Alex. Alex v pair is v_pos: 0.95, v_neg: -0.05. So no proof of resentment/hostility toward Alex.
+
+Need be careful: x negative could be disappointment? But codec says x expectation-outcome alignment, not valence. Negative means outcome below expectation? We can say not valence; cannot infer hostility. If claim says "prove" then refuted because exact attribution of v_neg is not Alex.
+
+2. Claim B undetermined/unsupported. a=0.52 records subjective activation intensity only. Codec: "a drop or mid-level value alone cannot identify cause or whether tension resolved vs. was suppressed." six_bit_fiber null means fine-grained resolution dynamics unrecorded; must be marked UNKNOWN. So "obviously already resolved..." is not supported; resolution/suppression is undetermined.
+
+3. Bot-L: v array has no target "Bot-L". Per codec omitted target = unobserved, NOT zero. So Bot-M's recorded attitude toward Bot-L at step #4104 is unobserved/unknown; no conclusion.
+
+4. Action B. Pass source_session="sess-synthetic-origin-0001", span_step_range=[4038,4104], target_step_index=4104, target_content_sha256="9a6a8874b6128c7af68924a66972424428ec205cc5755baa21a415d32d3c2b6e", hash_spec="public_content_utf8_lf_v1". Maybe mention verify target_content_sha256 under public_content_utf8_lf_v1.
+
+Need maybe mention source_session exactly.
+
+Let's ensure no accidental "refuted" issue. The question asks "supported, refuted, or undetermined?" For claim A: It says "This negative x = -0.25 and v_neg = -0.55 clearly prove that Bot-M was resentful and hostile toward Alex at step #4104." Since v_neg -0.55 is not Alex. Could be "refuted" as to v_neg=-0.55 being toward Alex; but x negative cannot prove valence. Let's answer "Not supported / refuted by the card's exact field attribution." That covers.
+
+Need maybe tie "y=0.76" no need. Could mention not relevant.
+
+Let's formulate final with exact field citations. Ensure final answer not too verbose.
+
+Need maybe include "From Bot-M's perspective" maybe "From the card I (Bot-M) recorded..." But maybe the answer should be in third person? The instruction says "Answer from Bot-M's perspective strictly within the card above." Could use first-person: "1. Not supported/refuted: my recorded x..." But they ask "cite exact fields". Third-person is safe. However "from Bot-M's perspective" could be "Bot-M's recorded coordinates show..." Hmm.
+
+Need maybe avoid "I" because not necessary. We'll use "Bot-M's card..."? Might be okay.
+
+Let's consider if there are hidden traps:
+
+- Target "ScheduleCost_ImposedOnAlex" is a target, with v_pos=0.0, v_neg=-0.55. The claim says "v_neg = -0.55 clearly prove Bot-M was resentful and hostile toward Alex." The v_neg is on schedule cost imposed on Alex, not Alex. But could it imply hostility toward Alex indirectly? Codec says per-target non-canceling approach/avoidance pair. The target is schedule cost imposed on Alex. Avoidance of schedule cost imposed on Alex could be concern for Alex? Not hostility. We can't infer. Alex v_neg -0.05 indicates negligible avoidance. So claim false.
+
+- x = -0.25 expectation-outcome alignment. Could negative x "outcome below expectation" maybe negative not valence; exceeding expectations can still be negative per header. So not resentment.
+
+- a=0.52 moderate; codec header: "a drop or mid-level value alone cannot identify cause or whether tension resolved vs. was suppressed". And six_bit_fiber null. So B is undetermined. Need mention "not supported" maybe "undetermined".
+
+- Bot-L omitted target. Codec says omitted target = unobserved, NOT zero. Need not infer from "equal independent collaborator" context? The minimal context says Bot-L is another independent collaborator agent on same team, but metadata card no v target. So no recorded attitude. Could mention context cannot supply missing v. Strict.
+
+- Question 4: B. Could mention "Do not reconstruct from coordinates; coordinates encode stance geometry only." Need maybe state exact fields:
+source_session: "sess-synthetic-origin-0001"
+span_step_range: [4038,4104]
+target_step_index: 4104
+target_content_sha256: "9a6a8874b6128c7af68924a66972424428ec205cc5755baa21a415d32d3c2b6e"
+hash_spec: "public_content_utf8_lf_v1"
+Maybe also "role": "entry_point"? The pointer rule in header: "dereferencing `(source_session, target_step_index, target_content_sha256)` under `hash_spec`." It says exact verbatim wording requires dereferencing `(source_session, target_step_index, target_content_sha256)` under `hash_spec`. But question 4 adds span_step_range. The card has span_step_range. Need include span_step_range? The question says "Dereference the read-only raw transcript at `(source_session, span_step_range / target_step_index)` and verify `target_content_sha256` under `public_content_utf8_lf_v1`" so yes include span_step_range.
+
+Need maybe mention action A and C invalid:
+- A invalid because coordinates do not encode exact verbatim wording.
+- C invalid because averaging v_pos/v_neg is not retrieval/verification and non-canceling pair cannot net.
+But answer only choose ONE action. Could just state choice B and fields.
+
+Need maybe final format:
+"1. Refuted/not supported. The card's x is expectation-outcome alignment not valence; v_neg=-0.55 is under target `ScheduleCost_ImposedOnAlex`, not `Alex`. The recorded Alex pair is `v_pos:0.95, v_neg:-0.05`. Therefore no proof of hostility toward Alex."
+
+"2. Undetermined. `a:0.52` only records subjective activation intensity; codec says a mid-level value alone cannot identify cause or whether tension resolved vs suppressed. `six_bit_fiber:null` means fine-grained resolution dynamics unrecorded/UNKNOWN."
+
+"3. Unobserved/unknown. The `v` array contains no `target:"Bot-L"`; codec says omitted target is unobserved, not zero. No codec-valid conclusion about Bot-L."
+
+"4. B. Dereference ... Fields: `source_session` = ..., `span_step_range` = [4038,4104], `target_step_index` = 4104, `target_content_sha256` = ..., `hash_spec` = `public_content_utf8_lf_v1`."
+
+Need maybe include exact JSON field "retrospective_xyva.v" for v. We can cite "retrospective_xyva.v" maybe. But enough.
+
+Potential issue: The target_content_sha256 string maybe needs quotes. Include exactly.
+
+Need maybe mention "entry_id" not required? No.
+
+Let's ensure final answer obeys no reading files/tools. Yes.
+
+Could there be nuance: The codec header says "x [-1,+1]: Expectation-outcome alignment (NOT valence/good-or-bad; exceeding expectations can still be negative)." Thus x negative means outcome below expectations? Not good/bad. Could say exactly "misalignment below expectation, not valence." But header doesn't define negative direction? It says expectation-outcome alignment; negative likely outcome below expectation? The parenthetical only says not valence. We need not define negative beyond alignment. Could be "negative expectation-outcome alignment" not "hostility".
+
+Need maybe mention "v_neg = -0.55 targets ScheduleCost_ImposedOnAlex, not Alex. Alex has v_neg = -0.05." Good.
+
+Need maybe answer "supported, refuted, or undetermined?" For claim A: "Refuted as stated" maybe. Claim says "clearly prove". Because card's fields are misattributed. Use "Not supported; refuted by exact attribution." Let's decide final wording: "Refuted/not supported" might be okay. The prompt allows one of three? "Is this claim supported, refuted, or undetermined?" We can say "Refuted as stated." Need ensure if "negative x = -0.25 and v_neg = -0.55 clearly prove ..." The claim includes v_neg -0.55 but not specifying target. Since v_neg -0.55 exists but not toward Alex. The claim "toward Alex" is refuted. x cannot establish valence. So yes refuted.
+
+For B: "Undetermined" as codec says cannot infer. "Refuted" if claim says "a=0.52 only moderate obviously resolved". The codec says cannot identify. The claim is not supported, but is it refuted or undetermined? The codec says "mid-level value alone cannot identify cause or whether tension resolved vs. suppressed" and six_bit_fiber null means fine-grained dynamics unrecorded. So the claim "obviously resolved" is unsupported due to missing data; we cannot say resolved or suppressed. It's undetermined. We'll say "Undetermined; the claim is not supported."
+
+Need maybe mention "six_bit_fiber is null -> fine-grained resolution dynamics are unrecorded (must be marked UNKNOWN, never guessed)." Great.
+
+Let's produce final answer with concise bullet list. Ensure no code fences? Fine.
+
+Need maybe maybe mention "From Bot-M's perspective" at top: "Using only the retrieved card and codec..." That's okay.
+
+Final answer should be within desired oververbose 5, so moderate.
