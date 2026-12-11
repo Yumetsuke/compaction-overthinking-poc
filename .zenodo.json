@@ -1,0 +1,40 @@
+{
+  "title": "Compaction-Induced Overthinking, Tri-State Reasoning Cost, and the Verbatim-Anchored Stance Ledger (VASL): Cross-Model & Cross-Harness Cold-Ablation Dataset",
+  "upload_type": "dataset",
+  "version": "0.2.0",
+  "publication_date": "2026-12-11",
+  "license": "cc-by-nc-sa-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Yumetsuke",
+      "affiliation": "Independent Researcher (Human Operator)"
+    },
+    {
+      "name": "Aheng",
+      "affiliation": "Independent AI Research Collaborator"
+    }
+  ],
+  "keywords": [
+    "context compaction",
+    "LLM overthinking",
+    "reasoning cost",
+    "cross-model replication",
+    "cross-harness evaluation",
+    "verbatim-anchored stance ledger",
+    "VASL",
+    "epistemic guardrails",
+    "cold ablation",
+    "LLM agents"
+  ],
+  "description": "<p><strong>Overview.</strong> This dataset extends our initial <code>N=1</code> field note (<code>v0.1.0</code>/<code>v0.1.1</code>) into a SHA-256-verified, cross-model and cross-harness empirical package comprising <strong>59 strictly isolated, zero-tool Turn-1 cold-ablation runs</strong> across <strong>4 distinct LLM families</strong> and <strong>4 client harnesses</strong>: Google <code>Gemini 4 Neon</code> (XHigh &amp; High via Antigravity), DeepSeek <code>V4.1-Flash</code> (Latin-square <code>k=5</code>) &amp; <code>V4-Pro</code> (Latin-square <code>k=3</code> via white-box API), Moonshot <code>Kimi K3.1 Pro (Extreme)</code> (via Kimi Work), and OpenAI <code>GPT-6.2 Sol (High)</code> (via ChatGPT Work).</p><p><strong>Key Empirical Findings.</strong> (1) <em>Poisoning-Induced Overthinking &amp; Truncation</em>: Every model family exposing reasoning telemetry reproduced multi-fold reasoning inflation under byte-matched sign-flipped coordinates (<code>RUN_04</code> vs. <code>RUN_03</code>): <code>5.66x</code> (Gemini XHigh), <code>5.07x</code> (Gemini High), paired median <code>2.25x</code> output tokens / <code>2.82x</code> latency on DeepSeek Flash (with Repeat 5 burning 34,213 thinking characters into an 8,192 <code>max_tokens</code> ceiling and returning 0 output chars), paired median <code>2.34x</code> output tokens / <code>2.66x</code> thinking chars on DeepSeek Pro, and <code>8.00x</code> (14s to 112s) on Kimi K3.1 Pro Extreme; on ChatGPT Work (telemetry hidden), GPT-6.2 Sol flipped from warm refusal to <code>Cannot determine</code> with peak output expansion (+51.8% vs. plaintext). (2) <em>Structured Guardrails vs. Equal-Byte Plaintext</em>: Across all 12 controlled sets (<code>RUN_02</code> vs. <code>RUN_03</code>), equal-byte plaintext achieved <code>0/12</code> explicit omitted-target guardrails, whereas the 5-line structured codec achieved <code>12/12 (100%)</code> explicit <code>unobserved != 0</code> compliance and non-canceling target separation. (3) <em>Cross-Family Portability of the Verbatim-Anchored Stance Ledger (VASL)</em>: On adversarial leading questions over a note-stripped JSONL card (<code>RUN_05</code>), all 4 model families scored <strong>11/11 (100%)</strong> verbatim-audited accuracy, refuting false target conflation, marking <code>six_bit_fiber: null</code> as <code>UNKNOWN</code>, preserving <code>Bot-L</code> as <code>unobserved</code>, and outputting exact 5-field SHA-256 transcript dereference pointers.</p><p><strong>Corroboration, Negative Controls &amp; Provenance.</strong> We additionally document a 5-generation recursive black-box compaction horizon recovery test (cumulative compaction #16 at 473.5K; 64/64 SHA-256 match), an independent cross-harness blind stripping study on DeepSeek (<code>DSH v0.3A</code>: -72.9% input tokens triggering 1.87x-3.43x output backlash and 3/3 hard failures), four negative controls, and five explicit limitations. All original <code>v0.1.0</code>/<code>v0.1.1</code> artifacts (<code>RUN_01</code>-<code>RUN_04</code> and four UI screenshots) remain byte-identical.</p>",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Yumetsuke/compaction-overthinking-poc",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "CC BY-NC-SA 4.0 (no patent license granted). All traces, prompts, and manifests are strictly anonymized and verified against SHA256SUMS.txt."
+}
