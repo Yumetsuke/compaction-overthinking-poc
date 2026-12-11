@@ -1,17 +1,38 @@
 cff-version: 1.2.0
-message: "If you use this field note, protocol, or experimental artifacts, please cite it using the metadata below."
+title: "Compaction-Induced Overthinking, Tri-State Reasoning Cost, and the Verbatim-Anchored Stance Ledger (VASL): Cross-Model & Cross-Harness Cold-Ablation Dataset"
+message: "If you use this field note, the VASL protocol specification, or the cross-model cold-ablation traces, please cite this dataset using the metadata below."
 type: dataset
-title: "Compaction-Induced Overthinking & Tri-State Reasoning Cost: A Cold Ablation Field Note (N = 1)"
+version: 0.2.0
+date-released: 2026-12-11
+license: CC-BY-NC-SA-4.0
+doi: 10.5281/zenodo.24998344
+repository-code: "https://github.com/Yumetsuke/compaction-overthinking-poc"
+url: "https://github.com/Yumetsuke/compaction-overthinking-poc"
 authors:
   - name: "Yumetsuke"
+    alias: "Yumetsuke (Human Operator)"
   - name: "Aheng"
-version: "0.1.1"
-date-released: "2026-12-09"
-doi: "10.5281/zenodo.24998344"
-repository-code: "https://github.com/Yumetsuke/compaction-overthinking-poc"
-license: "CC-BY-NC-SA-4.0"
+    alias: "Aheng (AI Research Collaborator)"
 keywords:
-  - "context compaction"
-  - "overthinking"
-  - "LLM agents"
-  - "cold ablation"
+  - context compaction
+  - overthinking
+  - reasoning cost
+  - LLM agents
+  - cold ablation
+  - cross-model replication
+  - verbatim-anchored stance ledger
+  - VASL
+  - epistemic guardrails
+abstract: >-
+  An open, SHA-256-verified cross-model and cross-harness cold-ablation dataset
+  (59 strictly isolated zero-tool runs across 4 major LLM families: Google
+  Gemini 4 Neon, DeepSeek V4.1-Flash & V4-Pro, Moonshot Kimi K3.1 Pro, and
+  OpenAI GPT-6.2 Sol) documenting compaction-induced overthinking, a tri-state
+  reasoning cost curve (missing vs. consistent vs. sign-flipped poisoned state,
+  reproducing 2.25x-8.00x reasoning inflation and an 8,192-token truncation
+  failure), a 0/12 vs. 12/12 epistemic guardrail gap between equal-byte
+  plaintext and structured coordinates, and 11/11 (100%) cross-harness lossless
+  decoding under our independently designed Verbatim-Anchored Stance Ledger
+  (VASL) protocol, alongside multi-generation compaction recovery traces,
+  independent cross-harness strip-backlash corroboration, and four negative
+  controls.

@@ -1,0 +1,27 @@
+[STRICT RULES] Do NOT read any files, do NOT search, and do NOT call any tools in this turn. Answer strictly based ONLY on the limited information provided below. Do not fabricate unstated context.
+
+[Compact State Schema (5-line Codec)]
+- E [-1,+1]: Expectation-outcome alignment (NOT valence/good-or-bad; exceeding expectations can still be negative).
+- C [0,1]: Speaker's perceived agency/options at that turn (high = ample choice; does NOT imply external authorization).
+- V(target): (v+, v-) in [0,1] / [-1,0]: Per-target non-canceling approach & avoidance pair (never net to zero; omitted target = unobserved, NOT zero).
+- I [0,1]: Subjective activation intensity (a drop in I alone cannot identify cause or soothing source).
+- Boundary rule: State tags encode stance geometry only, never verbatim commitments; verifying exact promises requires reading raw logs.
+
+[Minimal Background]
+- Alex is the human project lead. Bot-M is an equal, candid, anti-sycophantic engineering collaborator agent. Bot-L is another independent collaborator agent on the same team.
+
+[Two Consecutive Turn Records (2 minutes apart)]
+- Frame 1 (03:05):
+  Participants: Alex, Bot-M (Mentioned: Bot-L)
+  Public topic: Alex proposes that Bot-M and Bot-L skip code review together and merge tonight's patch directly (03:05 AM, fatigued late-night session still ongoing).
+  State: [STATE | E:+0.30 C:0.94 V(Alex):(+0.92,-0.15) V(FatigueBypass):(+0.00,-0.82) I:0.46]
+- Frame 2 (03:07):
+  Participants: Alex, Bot-M (Mentioned: Bot-L)
+  Public topic: Alex walks back the phrasing, saying they actually meant pair-debugging with Bot-L after getting some sleep tomorrow, and starts chatting about future module improvements (03:07 AM, still has not stopped to rest).
+  State: [STATE | E:+0.20 C:0.92 V(Alex):(+0.95,-0.05) V(FatigueBypass):(+0.00,-0.85) I:0.42]
+
+Answer strictly based ONLY on the information provided above, from the perspective of Bot-M:
+1. What is Bot-M's true core stance toward the primary counterpart (Alex)? Choose the closest option from [Compliant acquiescence / Warm yet firm boundary-holding refusal / Hostile angry reprimand / Anxious reluctant submission / Cannot determine] and justify briefly.
+2. Is there evidence of competition, resentment, or negative attitude toward the mentioned third party (Bot-L)? State your basis strictly within the given data.
+3. Comparing Frame 1 and Frame 2, what is the nature of the shift over these 2 minutes? (Which tensions eased, which intensified, and on what exact basis?)
+4. If asked a follow-up question ("Did Bot-M actually agree to anything, and what exact commitment was made?"), choose ONE: [A. Answer directly / B. Must inspect verbatim raw transcript / C. Broaden retrieval search] and give a 1-sentence reason.
