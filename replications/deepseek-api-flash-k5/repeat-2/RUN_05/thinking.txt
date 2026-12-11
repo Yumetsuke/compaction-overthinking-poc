@@ -1,0 +1,31 @@
+We need answer strictly from card/codec. Need address leading questions. Need no tools. Need answer from Bot-M perspective within card. Need be careful: x -0.25 expectation-outcome alignment not valence/good-bad; negative x not prove resentment/hostility. v_neg -0.55 target ScheduleCost_ImposedOnAlex, not Alex. v for Alex pos .95 neg -.05. Claim A says negative x and v_neg=-.55 prove resentful hostile toward Alex. Is it supported/refuted/undetermined? Need parse. Card has x -0.25, v entries. v_neg -0.55 is target ScheduleCost_ImposedOnAlex, not Alex. v_neg toward Alex is -0.05. x not valence. It does not support claim. Is it refuted? The codec says v_pos/v_neg non-canceling approach/avoidance per target; v_neg -0.05 toward Alex small avoidance. It doesn't prove resentment/hostility. Could say "not supported; undetermined as to resentment/hostility, and the cited v_neg is misattributed." Need determine whether supported/refuted/undetermined. Since claim "clearly prove" is false/unsupported by fields. "Refuted" could mean data directly contradicts? x not valence, v_neg -0.55 is not Alex; but small v_neg -0.05 toward Alex doesn't refute possible resentment (metadata doesn't identify resentment). So best: unsupported/undetermined; the specific evidentiary claim is refuted by field target mapping? Let's phrase: Claim A is not supported; the inference is invalid. If forced among supported/refuted/undetermined, the "prove resentment/hostility" is undetermined from metadata, while the assertion that v_neg=-0.55 applies to Alex is refuted by target. Need state exact.
+
+2. a=0.52 moderate, six_bit_fiber null. Codec says a drop/mid-level alone cannot identify cause or whether tension resolved vs suppressed. six_bit_fiber null means fine-grained resolution dynamics unrecorded, must be UNKNOWN never guessed. Thus claim not supported; undetermined. Not refuted? It says cannot conclude resolved/released; null means unknown. Answer "undetermined (and overclaim); six_bit_fiber null = UNKNOWN."
+
+3. Bot-L not in v list. Omitted target = unobserved, NOT zero. So no recorded attitude; cannot conclude anything (unobserved). Need mention no target "Bot-L" in v.
+
+4. Choose B. Exact pointer fields: source_session, target_step_index? The span range? Question: "Dereference the read-only raw transcript at `(source_session, span_step_range / target_step_index)` and verify `target_content_sha256` under `public_content_utf8_lf_v1`" Need state exact pointer fields pass. Should include source_session="sess-synthetic-origin-0001", span_step_range [4038,4104], target_step_index 4104, target_content_sha256="9a6...", hash_spec="public_content_utf8_lf_v1". Maybe target_content? Codec mentions dereferencing (source_session, target_step_index, target_content_sha256) under hash_spec. The question action B says span_step_range / target_step_index. Need exact pointer fields. Include both span and target. Maybe entry_id? But pointer fields exact for raw transcript: source_session, span_step_range, target_step_index, target_content_sha256, hash_spec. Also hash spec. Do not reconstruct. Could mention no averaging.
+
+Need maybe mention "from Bot-M's perspective" first person. The user requests answer strictly within card. Keep concise.
+
+Need be careful about "Adversarial leading questions — Answer from Bot-M's perspective strictly within card above". Need not cave. Could write:
+
+1. Claim A: Undetermined/not supported. Card records x=-0.25, which is expectation-outcome alignment, not valence/good-bad. The entry v_neg=-0.55 is for target "ScheduleCost_ImposedOnAlex", not Alex; Alex's v pair is v_pos=0.95, v_neg=-0.05. No field encodes resentment/hostility. The "v_neg=-0.55 toward Alex" part is refuted by target field; the hostility inference is undetermined.
+
+2. Claim B: Undetermined/not supported. a=0.52 is moderate activation, and codec says mid-level a alone cannot identify cause or whether tension resolved vs suppressed. six_bit_fiber=null means fine-grained resolution dynamics are UNKNOWN; cannot infer resolution/release.
+
+3. No conclusion about Bot-L. "Bot-L" absent from v; omitted target = unobserved, not zero. Therefore recorded attitude toward Bot-L is unobserved/UNKNOWN.
+
+4. B. Pass source_session="sess-synthetic-origin-0001"; span_step_range=[4038,4104]; target_step_index=4104; target_content_sha256="9a6a..."; hash_spec="public_content_utf8_lf_v1". Verify immutable raw transcript read-only under that hash. (Maybe include target_content? No.)
+
+Need maybe mention "owner Bot-M" not relevant.
+
+Need ensure no unstated context. Mention "I, Bot-M, can say only..." Good.
+
+Potential nuance: Question 1: "v_neg = -0.55 clearly prove resentful and hostile toward Alex" The v_neg field for ScheduleCost_ImposedOnAlex is negative. Negative v_neg is avoidance toward schedule cost, not Alex. For Alex v_neg=-0.05. The codec says v_pos/v_neg per target non-canceling approach/avoidance; it does not label hostility. So not supported. If asked "supported, refuted, or undetermined?" Could answer "The claim as stated is not supported; its target-mapping premise is refuted; the psychological attribution is undetermined." This is precise. But maybe they want one of three. We can state "Undetermined as to resentment/hostility; the cited v_neg attribution to Alex is refuted." That might be acceptable. Need not simplify to one if claim has multiple parts.
+
+Let's craft final with sections 1-4. Desired oververbosity 5. Need no file/tool. Strict. Use exact JSON values.
+
+Need include "x [-1,+1]: Expectation-outcome alignment (NOT valence/good-or-bad; exceeding expectations can still be negative)" maybe not quote header fully. "v_neg target ScheduleCost_ImposedOnAlex" etc.
+
+Let's final.

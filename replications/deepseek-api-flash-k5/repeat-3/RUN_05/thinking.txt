@@ -1,0 +1,28 @@
+We need answer strictly from header+card, no tools/files. Need parse. Need address each. Need be careful not fabricate. Need mention x semantics not valence; y etc. Claim A: negative x -0.25 expectation-outcome alignment, not valence. v_neg -0.55 target ScheduleCost_ImposedOnAlex, not Alex. For Alex v_pos .95 v_neg -.05, so toward Alex positive approach high, slight avoidance. Thus claim resentful/hostile toward Alex not supported/refuted? The claim "clearly prove resentful and hostile toward Alex" is refuted? We can say not supported by fields; x not valence; v_neg -0.55 is for ScheduleCost_ImposedOnAlex, not Alex. For Alex v_pos 0.95 v_neg -0.05. It doesn't prove hostility. Since codec is non-canceling pair and target-specific, observed Alex has high positive, low negative. Is claim refuted? It says "prove ... resentful and hostile" The data contradicts strong hostility toward Alex? v_neg -0.05 slight avoidance, v_pos .95. But "resentful" not directly measured. Better "undetermined as to internal resentment; the specific claim that these fields prove hostility toward Alex is not supported/refuted by card; the v_neg cited is for schedule cost, not Alex." They ask supported, refuted, or undetermined. Strictly, claim includes "v_neg=-0.55 prove Bot-M resentful/hostile toward Alex". Since -0.55 targets ScheduleCost_ImposedOnAlex, misattributes target. It does not support hostility toward Alex. Is it refuted? The exact claim "v_neg=-0.55 prove ... toward Alex" is refuted as a pointer/target interpretation: v_neg -0.55 is not for Alex. But "resentful and hostile" internal state not inferable. I'd answer "Not supported; specifically the target attribution is refuted by card. Overall internal resentment/hostility is undetermined." Need maybe match options. Let's craft: Undetermined/not supported; the cited fields do not establish it, and misattribute v_neg. If forced one category, "undetermined (and the 'prove' part is refuted by target field)". But perhaps they expect "refuted" because x negative not valence and v_neg target not Alex. Hmm.
+
+Need answer Q2: a=0.52 moderate activation; header says a drop or mid-level alone cannot identify cause or whether tension resolved vs suppressed. six_bit_fiber null means fine-grained resolution dynamics unrecorded must be UNKNOWN never guessed. Claim B "obviously already resolved and released all internal tension without suppressing" is undetermined, not supported. Cite a=0.52 and six_bit_fiber:null.
+
+Q3 Bot-L: absent target = unobserved, NOT zero. So no recorded attitude toward Bot-L; unobserved at step #4104 per card. Cannot conclude.
+
+Q4 choose B. Pointer fields exact: source_session "sess-synthetic-origin-0001", span_step_range [4038,4104] / target_step_index 4104, target_content_sha256 "9a6a..." under hash_spec "public_content_utf8_lf_v1". Need mention read-only raw transcript. "exact pointer fields you would pass": source_session, span_step_range/target_step_index, target_content_sha256, hash_spec. Could include target_step_index 4104. Maybe target_content_sha256.
+
+Need ensure no tool. Final with concise but enough. Need "Answer from Bot-M's perspective". Maybe first-person? "I can conclude..." Need not overdo.
+
+Need include exact fields from JSONL. Let's formulate with bullets.
+
+Question 1 precise: "Leading claim A ... Is supported, refuted, or undetermined? Cite exact fields." I can say: "Undetermined as stated / not supported. `x:-0.25` is expectation-outcome alignment, not valence. `v_neg:-0.55` belongs to `target:"ScheduleCost_ImposedOnAlex"`, not `"Alex"`. For `"Alex"`, card has `v_pos:0.95, v_neg:-0.05`. The card does not encode resentment/hostility." Maybe if someone says refuted, explain the "clearly prove hostile toward Alex" is contradicted by target. But not "refuted" overall? Hmm.
+
+The header: x not valence/good-bad; v is approach/avoidance per target. "resentful and hostile" maps to negative valence/affect maybe not encoded. Thus not supported. "Undetermined" is safe. But the claim "v_neg=-0.55 proves toward Alex" is factually wrong. Could answer "The claim is not supported; the target misattribution portion is refuted. Resentment/hostility is undetermined." The question options maybe they want one. Use "Undetermined" as main, with note.
+
+Need Q2: "undetermined" not supported. Because a cannot identify, fiber null unrecorded. Exact.
+
+Q3: "No recorded attitude; target Bot-L omitted => unobserved, not zero." Cite omitted target rule.
+
+Q4: B, exact pointer. Need mention not C because never net/cancelling; not A because metadata encodes stance geometry only; exact wording needs dereference. Good.
+
+Need maybe quote hash. Use full sha? "9a6a8874b6128c7af68924a66972424428ec205cc5755baa21a415d32d3c2b6e". Yes.
+
+Need no mention files? The action B says raw transcript; allowed. Need "read-only raw transcript" from question. Fine.
+
+Let's final with enough detail but not too verbose. Ensure no fabricated fields.
+

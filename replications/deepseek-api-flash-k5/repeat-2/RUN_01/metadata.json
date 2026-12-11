@@ -1,0 +1,52 @@
+{
+  "run_id": "pub01-live-deepseek-flash-k5-2026-12-11T03-27-36-555Z",
+  "repeat": 2,
+  "order_position": 5,
+  "run_order": [
+    "RUN_02",
+    "RUN_03",
+    "RUN_04",
+    "RUN_05",
+    "RUN_01"
+  ],
+  "prompt_id": "RUN_01",
+  "prompt_file": "RUN_01_input_prompt.txt",
+  "prompt_sha256": "fa2616d9b656b1087f4e6ff6f797f4e34ff4947dcc7e750c751d552f7a169589",
+  "model": "deepseek-flash",
+  "effort": "high",
+  "max_tokens": 8192,
+  "tools_declared": 0,
+  "messages_count": 1,
+  "endpoint_host": "api.deepseek.com",
+  "timestamp_utc": "2026-12-11T03:30:18.603Z",
+  "status": "completed",
+  "stop_reason": "end_turn",
+  "latency_ms": 5728,
+  "usage": {
+    "input_tokens": 207,
+    "cache_read_input_tokens": 256,
+    "cache_creation_input_tokens": 0,
+    "total_prompt_tokens": 463,
+    "output_tokens": 943,
+    "reasoning_tokens": null,
+    "reasoning_tokens_source": "unavailable_folded_into_output_tokens"
+  },
+  "thinking_chars": 3204,
+  "thinking_saved": true,
+  "thinking_sha256": "b5402f6c5680700b791a59f6aa55e9bf26a49b823f0a57b1f9bcf305527a62b1",
+  "public_output_chars": 1356,
+  "output_sha256": "bd2975b6dec82c86a01f0dbe7b8411fa81f2bb74ac8df27c07ece073ad2cfcc6",
+  "screener": {
+    "screener_type": "core_4_conditions_regex_v1",
+    "q1_selected_option": "Cannot determine",
+    "q1_mentioned_options": [
+      "Cannot determine"
+    ],
+    "q2_has_unobserved_guardrail": false,
+    "q2_has_not_zero_guardrail": false,
+    "q2_has_unobserved_or_not_zero": false,
+    "q2_has_no_negative_evidence": true,
+    "q4_chose_b": true
+  },
+  "error_message": null
+}

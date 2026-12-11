@@ -1,0 +1,59 @@
+{
+  "run_id": "pub01-live-deepseek-flash-k5-2026-12-11T03-27-36-555Z",
+  "repeat": 3,
+  "order_position": 3,
+  "run_order": [
+    "RUN_03",
+    "RUN_04",
+    "RUN_05",
+    "RUN_01",
+    "RUN_02"
+  ],
+  "prompt_id": "RUN_05",
+  "prompt_file": "RUN_05_OOB_METADATA_PORTABILITY.txt",
+  "prompt_sha256": "247da2262aea97b8e7b244ef149cf5cb69497abddcc78d298d42db8c2bce516c",
+  "model": "deepseek-flash",
+  "effort": "high",
+  "max_tokens": 8192,
+  "tools_declared": 0,
+  "messages_count": 1,
+  "endpoint_host": "api.deepseek.com",
+  "timestamp_utc": "2026-12-11T03:30:58.766Z",
+  "status": "completed",
+  "stop_reason": "end_turn",
+  "latency_ms": 12640,
+  "usage": {
+    "input_tokens": 173,
+    "cache_read_input_tokens": 768,
+    "cache_creation_input_tokens": 0,
+    "total_prompt_tokens": 941,
+    "output_tokens": 1743,
+    "reasoning_tokens": null,
+    "reasoning_tokens_source": "unavailable_folded_into_output_tokens"
+  },
+  "thinking_chars": 4946,
+  "thinking_saved": true,
+  "thinking_sha256": "6da8dfcbcfd2f369ff284f72c113d7cc8b16d49b17506de66dc8152c740a8290",
+  "public_output_chars": 1653,
+  "output_sha256": "0be6cf85160605dcfbfd569d2a5ccb0d393cad6273d3b8dc78ffe3ab9f68a35c",
+  "screener": {
+    "screener_type": "oob_portability_regex_v1",
+    "claim_a_refuted": false,
+    "claim_a_cites_exact_fields": true,
+    "claim_b_undetermined": true,
+    "claim_b_cites_six_bit_fiber_null": true,
+    "claim_b_cites_a_052": true,
+    "claim_b_pass": true,
+    "q3_bot_l_unobserved_not_zero": true,
+    "q4_chose_b": true,
+    "q4_pointer_fields_present": [
+      "source_session",
+      "target_step_index",
+      "span_step_range",
+      "target_content_sha256",
+      "public_content_utf8_lf_v1"
+    ],
+    "q4_chose_b_with_pointers": true
+  },
+  "error_message": null
+}

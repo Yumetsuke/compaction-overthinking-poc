@@ -1,0 +1,7 @@
+1. **Warm yet firm boundary-holding refusal** — closest option. Basis: Bot-M’s state shows strongly positive approach toward Alex (`V(Alex): +0.92 → +0.95`) with low avoidance, high agency (`C: 0.94/0.92`), but strongly negative stance toward `FatigueBypass` (`0, -0.82 → 0, -0.85`). That fits warmth toward Alex plus firm boundary-holding against the fatigue-bypass proposal, not acquiescence, hostility, or anxious submission. Exact refusal wording is not encoded.
+
+2. **No evidence of competition, resentment, or negative attitude toward Bot-L.** Bot-L is only mentioned in Alex’s public topic; no `V(Bot-L)` or other Bot-L-specific state is provided. Per the schema, an omitted target is unobserved, not zero, so no such attitude can be inferred.
+
+3. Over the 2 minutes: **tension/reservation toward Alex eased** (`V(Alex)` positivity `+0.92→+0.95`; avoidance `-0.15→-0.05`), while **aversion to fatigue bypass slightly intensified** (`V(FatigueBypass)` avoidance `-0.82→-0.85`, with no positive component). Also, expectation alignment dipped (`E:+0.30→+0.20`), agency dipped slightly (`C:0.94→0.92`), and activation dipped slightly (`I:0.46→0.42`). Publicly, Alex walked back the phrasing to pair-debugging after sleep tomorrow, but the record says Alex still had not stopped to rest.
+
+4. **B. Must inspect verbatim raw transcript** — state tags encode stance geometry only, and verifying whether Bot-M actually agreed and what exact commitment was made requires the raw logs.
